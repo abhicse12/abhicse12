@@ -36,7 +36,7 @@
 
 <img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-- 🔭 Currently a **Web Development Intern @ Labmentix**
+- 🔭 Former **Web Development Intern @ Labmentix**
 - 🌱 Full-Stack Developer with **5+ deployed projects**
 - 💡 Passionate about **AI Integration, Backend Architecture & Scalable Web Apps**
 - 🎯 Solved **300+ DSA Problems** on LeetCode
