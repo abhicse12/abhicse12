@@ -116,10 +116,25 @@
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
+| 🤖 **[Smart App Builder](https://github.com/abhicse12/Smart-App-Builder)** ([Live](https://abhiappbuilder.duckdns.org/)) | Multi-agent AI platform that builds full-stack apps from plain English | React • Node.js • MongoDB • Gemini AI • Docker • AWS EC2 |
+| ☁️ **[CloudDrive](https://github.com/abhicse12/CloudDrive)** ([Live](https://d1hny9mjg573c.cloudfront.net/)) | Google Drive-style cloud storage SaaS | React • Node.js • PostgreSQL • Prisma • AWS • Terraform |
+| 🎓 **[Sophix Success Institute](https://sophixsuccessinstitute.in/)** | Coaching institute website & role-based portal | React • Node.js • MongoDB Atlas • Gemini AI |
 | 🚀 **[EchoVerse](https://github.com/abhicse12/EchoVerse)** | Reddit-inspired AI community platform | Next.js • Prisma • PostgreSQL • Groq AI |
 | 🎙️ **[Transcripto](https://github.com/abhicse12/Transcripto)** | AI Speech-to-Text SaaS | React • Node.js • MongoDB • AssemblyAI |
 | ⚡ **[MeterFlow](https://github.com/abhicse12/MeterFlow)** | API Gateway & Billing Platform | Express • Redis • JWT • Razorpay |
 | 🌦️ **[Weather App](https://github.com/abhicse12/Weather-App)** | Dockerized Weather Application | Node.js • Docker • OpenWeather API |
+
+### 🔹 Smart App Builder — AI App Generation Platform
+
+Final-year team project that turns a plain-English prompt into a runnable full-stack app using a 4-stage agent pipeline (Architect → Coder → Validator → Fixer), RAG, **Gemini AI** with Groq fallback, and isolated Docker sandboxes with automatic self-healing. Deployed on **AWS EC2** with NGINX and GitHub Actions CI/CD.
+
+### 🔹 CloudDrive — Cloud Storage SaaS
+
+File storage and sharing platform with streaming uploads, per-user quotas, folders, secure share links, and an admin panel. Deployed on **AWS** (ECS, RDS, S3, CloudFront, SES) using Terraform, with CloudWatch monitoring and GitHub Actions CI/CD.
+
+### 🔹 Sophix Success Institute — Coaching Institute Portal
+
+Website and student/teacher/admin portal with JWT and Google OAuth, attendance, marks, fee tracking, auto-generated PDF report cards, and a **Gemini AI** chatbot. Hosted on Cloudflare Pages, Render, and MongoDB Atlas.
 
 ### 🔹 EchoVerse — AI-Powered Community Discussion Platform
 
