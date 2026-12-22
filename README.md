@@ -36,10 +36,10 @@
 
 <img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-- 🔭 Former **Web Development Intern @ Labmentix**
+- 🔭 Former **Software Developer Intern @ Labmentix**
 - 🌱 Full-Stack Developer with **5+ deployed projects**
 - 💡 Passionate about **AI Integration, Backend Architecture & Scalable Web Apps**
-- 🎯 Solved **300+ DSA Problems** on LeetCode
+- 🎯 Solved **400+ DSA Problems** on LeetCode
 - 🎓 B.Tech CSE (AI-ML), G.H. Raisoni College of Engineering & Management, Pune
 - 📫 **Email:** **pandeyabhisbek8@gmail.com**
 
@@ -94,6 +94,20 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 
+### AWS Cloud
+
+<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Amazon_SES-DD344C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Security_Groups-232F3E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Elastic_IP-232F3E?style=for-the-badge"/>
+
 </div>
 
 ---
@@ -129,7 +143,7 @@ Weather application using OpenWeather API with Dockerized backend and deployment
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,react,nextjs,nodejs,express,mongodb,postgres,prisma,redis,tailwind,bootstrap,docker,git,github,vercel,postman,vscode&perline=10"/>
+<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,react,nextjs,nodejs,express,mongodb,postgres,prisma,redis,tailwind,bootstrap,docker,aws,git,github,vercel,postman,vscode&perline=10"/>
 
 </div>
 
